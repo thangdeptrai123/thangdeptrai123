@@ -11,7 +11,7 @@
 - 🎓 **4th-Year Student** at **Faculty of Electronics and Telecommunications**, University of Science, VNU-HCM (**HCMUS**).
 - 🔬 Focused on **IC Design (Analog/Digital)** and **Embedded Systems / IoT**.
 - 💼 Open to **Internship / Fresher** opportunities in **IC Design, FPGA, and Embedded Firmware**.
-- 📫 Reach me at: **[email-cua-ban@gmail.com]**
+- 📫 Reach me at: **tranducthang2005.thang2005@gmail.com**
 
 ---
 
