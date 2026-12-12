@@ -71,7 +71,6 @@ University of Science, VNU-HCM (HCMUS)
 ### 📫 Contact
 - **Email:** [tranducthang2005.thang2005@gmail.com](mailto:tranducthang2005.thang2005@gmail.com)
 - **GitHub:** [github.com/thangdeptrai123](https://github.com/thangdeptrai123)
-**thangdeptrai123/thangdeptrai123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
